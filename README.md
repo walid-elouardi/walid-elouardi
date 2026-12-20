@@ -16,15 +16,15 @@ I am a fourth-year engineering student specializing in cybersecurity and embedde
 
 ## Engineering portfolio
 
-**[Explore selected case studies, architecture diagrams and technical details](https://github.com/walidelouardi5-droid/walidelouardi5-droid/blob/main/projects/README.md).**
+**[Explore selected case studies, architecture diagrams and technical details](https://github.com/walid-elouardi/walid-elouardi/blob/main/projects/README.md).**
 
 | Project | What I built or studied | Status |
 | :--- | :--- | :--- |
-| **[DARKOR — Windows Server Lab](https://github.com/walidelouardi5-droid/walidelouardi5-droid/blob/main/projects/README.md#01--darkor-windows-server-infrastructure)** | Active Directory, DNS/DHCP, GPO, SMB/NTFS permissions and RDP | Academic lab |
-| **[Secure Linux Submission & Archiving Platform](https://github.com/walidelouardi5-droid/walidelouardi5-droid/blob/main/projects/README.md#02--secure-linux-submission-and-archive-platform)** | Five Ubuntu VMs, SFTP chroot, quotas, DNS, Apache, systemd timers and SHA-256 restoration checks | Completed |
-| **[IoT Security Lab](https://github.com/walidelouardi5-droid/walidelouardi5-droid/blob/main/projects/README.md#03--defensive-iot-security-lab)** | ESP32, Ubuntu, Kali Linux, Cowrie honeypot, Snort/Suricata and Wireshark in a controlled environment | Academic lab |
-| **[Enterprise Network Lab](https://github.com/walidelouardi5-droid/walidelouardi5-droid/blob/main/projects/README.md#05--enterprise-network-lab)** | Cisco Packet Tracer, VLANs, 802.1Q trunking, inter-VLAN routing, STP and network diagnostics | Academic lab |
-| **[Secure Industrial IoT Maintenance System](https://github.com/walidelouardi5-droid/walidelouardi5-droid/blob/main/projects/README.md#04--secure-industrial-iot-maintenance-system)** | Planned ESP32 migration, authenticated dashboard, TLS, role-based access, logging and STRIDE threat model | Planned |
+| **[DARKOR — Windows Server Lab](https://github.com/walid-elouardi/walid-elouardi/blob/main/projects/README.md#01--darkor-windows-server-infrastructure)** | Active Directory, DNS/DHCP, GPO, SMB/NTFS permissions and RDP | Academic lab |
+| **[Secure Linux Submission & Archiving Platform](https://github.com/walid-elouardi/walid-elouardi/blob/main/projects/README.md#02--secure-linux-submission-and-archive-platform)** | Five Ubuntu VMs, SFTP chroot, quotas, DNS, Apache, systemd timers and SHA-256 restoration checks | Completed |
+| **[IoT Security Lab](https://github.com/walid-elouardi/walid-elouardi/blob/main/projects/README.md#03--defensive-iot-security-lab)** | ESP32, Ubuntu, Kali Linux, Cowrie honeypot, Snort/Suricata and Wireshark in a controlled environment | Academic lab |
+| **[Enterprise Network Lab](https://github.com/walid-elouardi/walid-elouardi/blob/main/projects/README.md#05--enterprise-network-lab)** | Cisco Packet Tracer, VLANs, 802.1Q trunking, inter-VLAN routing, STP and network diagnostics | Academic lab |
+| **[Secure Industrial IoT Maintenance System](https://github.com/walid-elouardi/walid-elouardi/blob/main/projects/README.md#04--secure-industrial-iot-maintenance-system)** | Planned ESP32 migration, authenticated dashboard, TLS, role-based access, logging and STRIDE threat model | Planned |
 | **Industrial Maintenance Call Terminal** | Arduino Uno, ultrasonic detection, IR control, serial communication and Python dashboard | Completed prototype |
 | **Maintenance Flow** | Industrial maintenance workflow application with Flask/MySQL, role-based access, validation and audit history | Internship project |
 | **Linux Administration & Automation** | Bash, SSH/SFTP, permissions, quotas, scheduled tasks and VMware | Academic lab |
@@ -56,6 +56,6 @@ Some source repositories are private. This portfolio presents project summaries 
 ## Connect
 
 - [LinkedIn — Walid El Ouardi](https://www.linkedin.com/in/walid-el-ouardi-33a737411/)
-- [GitHub repositories](https://github.com/walidelouardi5-droid?tab=repositories)
+- [GitHub repositories](https://github.com/walid-elouardi?tab=repositories)
 
 *All security experiments are performed on authorized systems in controlled laboratory environments.*
