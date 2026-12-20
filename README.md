@@ -5,14 +5,12 @@
 Building practical systems and network security labs, exploring security operations, and applying cybersecurity principles to embedded and industrial IoT systems.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Walid%20El%20Ouardi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/walid-el-ouardi-33a737411/)
-![CompTIA Security+](https://img.shields.io/badge/CompTIA%20Security%2B-Exam%20scheduled-CC0000?style=flat-square)
 ![Focus](https://img.shields.io/badge/Focus-Infrastructure%20%26%20IoT%20Security-1B4965?style=flat-square)
 
 ## About me
 
 I am a fourth-year engineering student specializing in cybersecurity and embedded systems. My hands-on work combines Linux and Windows Server administration, enterprise networking, defensive security monitoring, software development and embedded devices.
 
-- **Currently preparing for:** CompTIA Security+ — exam booked; certification in progress.
 - **Next project:** a secure ESP32 industrial maintenance-call system.
 - **Interests:** infrastructure security, network defense, system hardening, security operations and industrial IoT.
 
@@ -51,7 +49,6 @@ Some source repositories are private. This portfolio presents project summaries 
 
 ## Current roadmap
 
-- Complete CompTIA Security+ exam preparation.
 - Develop the secure ESP32 maintenance system and document the threat model.
 - Strengthen practical defensive security skills through repeatable, authorized lab exercises.
 - Publish sanitized technical documentation and reproducible project demonstrations.
